@@ -513,6 +513,10 @@ ul, ol {
   filter: drop-shadow(0 18px 42px rgba(16, 185, 129, 0.28));
 }
 
+.brand-panel-inner picture {
+  display: contents;
+}
+
 .brand-panel-ring {
   position: absolute;
   inset: -1px;

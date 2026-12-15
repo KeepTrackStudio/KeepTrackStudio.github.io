@@ -9,7 +9,8 @@ index.html            # 단일 페이지 (KR 기본, EN 토글)
 assets/styles.css     # 디자인 시스템 + 반응형
 assets/script.js      # KR/EN 전환, 헤더 상태, 스크롤 리빌
 assets/logo.jpg       # 원본 로고 이미지
-assets/logo-full.png  # 배경 제거 로고 (히어로)
+assets/logo-full.png  # 배경 제거 로고 (히어로, WebP 우선 + PNG 대체)
+assets/logo-full.webp
 assets/logo-mark.png  # 심볼만 크롭 (헤더/푸터)
 assets/og-image.png   # OG/SNS 공유 이미지 (1200x630)
 assets/icon-192.png, icon-512.png, apple-touch-icon.png, favicon.ico
