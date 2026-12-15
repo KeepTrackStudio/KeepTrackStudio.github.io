@@ -15,6 +15,10 @@
         "KeepTrackStudio는 자취·생활 관리 앱부터 1인 개발자를 위한 생산성 플랫폼까지, 매일의 루틴을 가볍게 만들어주는 실용적인 소프트웨어를 만드는 독립 프로덕트 스튜디오입니다.",
       ogTitle: "KeepTrackStudio — 일상의 사소한 불편함을 줄이고, 삶을 더 쾌적하게 만듭니다.",
       skip: "본문 바로가기",
+      "brand.aria": "KeepTrackStudio 홈",
+      "logo.alt": "KeepTrackStudio 로고",
+      "nav.aria": "주요 메뉴",
+      "footerNav.aria": "푸터 메뉴",
       "nav.products": "프로덕트",
       "nav.philosophy": "철학",
       "nav.contact": "문의",
@@ -68,6 +72,10 @@
         "KeepTrackStudio is an independent product studio building clean, intuitive apps and web tools—from household management to indie builder platforms.",
       ogTitle: "KeepTrackStudio — Making everyday life smoother, one practical tool at a time.",
       skip: "Skip to content",
+      "brand.aria": "KeepTrackStudio home",
+      "logo.alt": "KeepTrackStudio logo",
+      "nav.aria": "Main menu",
+      "footerNav.aria": "Footer menu",
       "nav.products": "Products",
       "nav.philosophy": "Philosophy",
       "nav.contact": "Contact",
@@ -115,7 +123,7 @@
       "contact.label": "Contact",
       "contact.title": "Partnerships and inquiries",
       "contact.body":
-        "For partnerships, AdSense, affiliate reviews, or user questions, write to our official email below. Every message is read.",
+        "For partnerships, AdSense, affiliate reviews, or user questions, write to our official email below. We read every message.",
       "contact.note": "AdSense and affiliate review inquiries are answered at the same address."
     }
   };
@@ -188,6 +196,16 @@
       if (typeof value === "string") el.innerHTML = value;
     });
 
+    document.querySelectorAll("[data-i18n-alt]").forEach(function (el) {
+      var value = copy[el.getAttribute("data-i18n-alt")];
+      if (typeof value === "string") el.setAttribute("alt", value);
+    });
+
+    document.querySelectorAll("[data-i18n-aria]").forEach(function (el) {
+      var value = copy[el.getAttribute("data-i18n-aria")];
+      if (typeof value === "string") el.setAttribute("aria-label", value);
+    });
+
     var skip = document.querySelector(".skip-link");
     if (skip && copy.skip) skip.textContent = copy.skip;
 
@@ -253,7 +271,14 @@
   function boot() {
     applyLang(initialLang());
     initHeader();
-    initReveal();
+
+    try {
+      initReveal();
+    } catch (e) {
+      document.querySelectorAll("[data-reveal]").forEach(function (el) {
+        el.classList.add("is-visible");
+      });
+    }
 
     document.querySelectorAll("[data-set-lang]").forEach(function (btn) {
       btn.addEventListener("click", function () {
