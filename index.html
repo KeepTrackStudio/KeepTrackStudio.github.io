@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>KeepTrackStudio — 일상의 사소한 불편함을 줄이는 독립 프로덕트 스튜디오</title>
 <meta name="description" content="KeepTrackStudio는 자취·생활 관리 앱부터 1인 개발자를 위한 생산성 플랫폼까지, 매일의 루틴을 가볍게 만들어주는 실용적인 소프트웨어를 만드는 독립 프로덕트 스튜디오입니다.">
-<meta name="keywords" content="KeepTrackStudio, 독립 프로덕트 스튜디오, 인디 개발, 생산성 앱, PainPick, SellerPass, SheetFlow, PDF 엑셀 변환, Calendar &amp; Budget">
+<meta name="keywords" content="KeepTrackStudio, 독립 프로덕트 스튜디오, 인디 개발, 생산성 앱, PainPick, SellerPass, SheetFlow, TaxMate, PDF 엑셀 변환, 부가세 정리, Calendar &amp; Budget">
 <meta name="author" content="KeepTrackStudio">
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#070C11">
@@ -44,7 +44,7 @@
 
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="/assets/styles.css?v=4">
+<link rel="stylesheet" href="/assets/styles.css?v=5">
 
 <script type="application/ld+json">
 {
@@ -127,7 +127,7 @@
           </a>
         </div>
         <ul class="hero-stats" data-reveal data-reveal-delay="4">
-          <li><strong>03</strong><span data-i18n="hero.stat1">운영 중인 서비스</span></li>
+          <li><strong>04</strong><span data-i18n="hero.stat1">운영 중인 서비스</span></li>
           <li><strong>01</strong><span data-i18n="hero.stat2">선보일 예정</span></li>
         </ul>
       </div>
@@ -241,7 +241,33 @@
           </div>
         </article>
 
-        <article class="card card-upcoming" data-reveal data-reveal-delay="3">
+        <article class="card" data-reveal data-reveal-delay="3">
+          <div class="card-inner">
+            <div class="card-top">
+              <span class="tag">Web SaaS</span>
+              <span class="status status-live">
+                <span class="status-dot" aria-hidden="true"></span>
+                <span data-i18n="status.live">운영 중</span>
+              </span>
+            </div>
+            <h3 class="card-title">TaxMate</h3>
+            <p class="card-desc" data-i18n="p5.desc">
+              홈택스 매입매출·현금영수증·사업용 카드 엑셀을 공제·불공제로 자동 분류하고 예상 부가세를 계산하는 브라우저 기반 정리기
+            </p>
+            <div class="card-value">
+              <span class="value-label" data-i18n="coreValue">핵심 가치</span>
+              <p class="value-text" data-i18n="p5.value">파일을 서버로 보내지 않고 브라우저에서만 처리, 세무사 전달용 3시트 엑셀까지 무료</p>
+            </div>
+            <div class="card-links">
+              <a class="card-link" href="https://taxmate-jet.vercel.app" target="_blank" rel="noopener noreferrer">
+                <span data-i18n="p5.link1">서비스 바로가기</span>
+                <svg viewBox="0 0 24 24" aria-hidden="true" class="icon icon-sm"><path d="M14 4h6v6"/><path d="M20 4 11 13"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card card-upcoming" data-reveal data-reveal-delay="4">
           <div class="card-inner">
             <div class="card-top">
               <span class="tag">Upcoming</span>
@@ -340,6 +366,6 @@
   </div>
 </footer>
 
-<script src="/assets/script.js?v=4" defer></script>
+<script src="/assets/script.js?v=5" defer></script>
 </body>
 </html>
