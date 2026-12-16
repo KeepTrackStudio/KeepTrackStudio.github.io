@@ -24,5 +24,5 @@ robots.txt, sitemap.xml, site.webmanifest
 - 프로덕트 카드: `index.html`의 `.card` 블록
 - 색상/타이포: `assets/styles.css` 상단 `:root` 변수
 
-> CSS/JS를 고쳤다면 `index.html`의 `?v=2` 숫자를 올려 주세요. GitHub Pages가 파일을 10분간 캐시해서,
+> CSS/JS를 고쳤다면 `index.html`의 `?v=7` 숫자를 올려 주세요. GitHub Pages가 파일을 10분간 캐시해서,
 > 숫자를 올리지 않으면 돌아오는 방문자에게 예전 화면이 보일 수 있습니다.

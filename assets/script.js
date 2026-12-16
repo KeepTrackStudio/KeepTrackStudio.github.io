@@ -12,7 +12,7 @@
     ko: {
       documentTitle: "KeepTrackStudio — 일상의 사소한 불편함을 줄이는 독립 프로덕트 스튜디오",
       description:
-        "KeepTrackStudio는 자취·생활 관리 앱부터 1인 개발자를 위한 생산성 플랫폼까지, 매일의 루틴을 가볍게 만들어주는 실용적인 소프트웨어를 만드는 독립 프로덕트 스튜디오입니다.",
+        "KeepTrackStudio는 1인 개발자·셀러·사업자의 반복 업무를 줄이는 웹 도구를 만드는 독립 프로덕트 스튜디오입니다. PainPick, SellerPass, SheetFlow, TaxMate를 운영 중이며, 일정·가계부 앱 Calendar & Budget도 준비하고 있습니다.",
       ogTitle: "KeepTrackStudio — 일상의 사소한 불편함을 줄이고, 삶을 더 쾌적하게 만듭니다.",
       skip: "본문 바로가기",
       "brand.aria": "KeepTrackStudio 홈",
@@ -26,7 +26,7 @@
       "hero.title1": "일상의 사소한 불편함을 줄이고,",
       "hero.title2": '<span class="grad-text">삶을 더 쾌적하게</span> 만듭니다.',
       "hero.sub":
-        "KeepTrackStudio는 자취·생활 관리 앱부터 1인 개발자를 위한 생산성 플랫폼까지, 매일의 루틴을 가볍게 만들어주는 실용적인 소프트웨어를 만드는 독립 프로덕트 스튜디오입니다.",
+        "KeepTrackStudio는 1인 개발자·셀러·사업자의 반복 업무를 줄이는 웹 도구를 만드는 독립 프로덕트 스튜디오입니다. PainPick, SellerPass, SheetFlow, TaxMate를 운영 중이며, 일정·가계부 앱 Calendar & Budget도 준비하고 있습니다.",
       "hero.cta1": "프로덕트 보기",
       "hero.cta2": "문의하기",
       "hero.stat1": "운영 중인 서비스",
@@ -55,6 +55,14 @@
       "p5.desc": "홈택스 매입매출·현금영수증·사업용 카드 엑셀을 공제·불공제로 자동 분류하고 예상 부가세를 계산하는 브라우저 기반 정리기",
       "p5.value": "파일을 서버로 보내지 않고 브라우저에서만 처리, 세무사 전달용 3시트 엑셀까지 무료",
       "p5.link1": "서비스 바로가기",
+      "p1.audience": "1인 개발자",
+      "p1.price": "무료 + Pro",
+      "p2.audience": "구매대행·위탁판매 셀러",
+      "p3.audience": "일정·가계부",
+      "p4.audience": "문서·회계 업무",
+      "p4.price": "무료",
+      "p5.audience": "사업자·프리랜서",
+      "p5.price": "무료",
       "philosophy.label": "Philosophy",
       "philosophy.title": "KeepTrackStudio가 추구하는 3가지 원칙",
       "philosophy.lead": "화려한 기능보다, 매일 쓰는 사람의 손에 익는 도구를 만듭니다.",
@@ -71,13 +79,20 @@
       "contact.body":
         "파트너십, 애드센스, 제휴 심사, 사용자 문의 등 모든 연락은 아래 공식 이메일로 받고 있습니다. 편하게 보내주세요.",
       "contact.note": "애드센스·제휴 심사 관련 안내도 동일한 이메일로 회신드립니다.",
+      "footer.operator": "운영: KeepTrackStudio",
+      "footer.contact": "문의",
+      "footer.byline": "모든 프로덕트는 by KeepTrackStudio",
+      "footer.policies": "제품 정책",
+      "footer.sheetflowPrivacy": "SheetFlow 개인정보처리방침",
+      "footer.sheetflowTerms": "SheetFlow 이용약관",
+      "footerPolicies.aria": "제품 정책",
       "footer.coffee": "☕ 커피 한 잔 후원하기",
       "footer.coffeeAria": "Buy Me a Coffee에서 커피 한 잔으로 후원하기 (새 창)"
     },
     en: {
       documentTitle: "KeepTrackStudio — Making everyday life smoother, one practical tool at a time",
       description:
-        "KeepTrackStudio is an independent product studio building clean, intuitive apps and web tools—from household management to indie builder platforms.",
+        "KeepTrackStudio is an independent product studio building web tools for indie developers, online sellers, and small business owners. We run PainPick, SellerPass, SheetFlow, and TaxMate, with Calendar & Budget—a calendar and budgeting app—on the way.",
       ogTitle: "KeepTrackStudio — Making everyday life smoother, one practical tool at a time.",
       skip: "Skip to content",
       "brand.aria": "KeepTrackStudio home",
@@ -91,7 +106,7 @@
       "hero.title1": "Making everyday life smoother,",
       "hero.title2": '<span class="grad-text">one practical tool</span> at a time.',
       "hero.sub":
-        "KeepTrackStudio is an independent product studio building clean, intuitive apps and web tools—from household management to indie builder platforms.",
+        "KeepTrackStudio is an independent product studio building web tools for indie developers, online sellers, and small business owners. We run PainPick, SellerPass, SheetFlow, and TaxMate, with Calendar & Budget—a calendar and budgeting app—on the way.",
       "hero.cta1": "Explore products",
       "hero.cta2": "Get in touch",
       "hero.stat1": "Live services",
@@ -124,6 +139,14 @@
         "A browser-based VAT organizer that reads Hometax purchase and sales invoices, cash receipts, and business card statements, flags non-deductible items, and estimates the VAT you owe.",
       "p5.value": "Files never leave your browser, and a three-sheet Excel summary for your accountant is free.",
       "p5.link1": "Visit service",
+      "p1.audience": "Indie developers",
+      "p1.price": "Free + Pro",
+      "p2.audience": "Purchasing-agent & consignment sellers",
+      "p3.audience": "Calendar & budgeting",
+      "p4.audience": "Documents & accounting",
+      "p4.price": "Free",
+      "p5.audience": "Business owners & freelancers",
+      "p5.price": "Free",
       "philosophy.label": "Philosophy",
       "philosophy.title": "Three principles behind everything we build",
       "philosophy.lead": "We would rather make a tool that fits your hand every day than a long list of features.",
@@ -141,6 +164,13 @@
       "contact.body":
         "For partnerships, AdSense, affiliate reviews, or user questions, write to our official email below. We read every message.",
       "contact.note": "AdSense and affiliate review inquiries are answered at the same address.",
+      "footer.operator": "Operated by KeepTrackStudio",
+      "footer.contact": "Contact",
+      "footer.byline": "All products by KeepTrackStudio",
+      "footer.policies": "Product policies",
+      "footer.sheetflowPrivacy": "SheetFlow Privacy Policy",
+      "footer.sheetflowTerms": "SheetFlow Terms",
+      "footerPolicies.aria": "Product policies",
       "footer.coffee": "☕ Buy Me a Coffee",
       "footer.coffeeAria": "Support KeepTrackStudio on Buy Me a Coffee (opens in a new tab)"
     }

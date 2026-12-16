@@ -639,10 +639,16 @@ ul, ol {
 
 .card-top {
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   justify-content: space-between;
   gap: 12px;
   margin-bottom: 18px;
+}
+
+.card-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
 }
 
 .tag {
@@ -657,6 +663,19 @@ ul, ol {
   font-weight: 600;
   letter-spacing: 0.08em;
   text-transform: uppercase;
+}
+
+.tag-audience {
+  text-transform: none;
+  letter-spacing: 0;
+}
+
+.tag-price {
+  border-color: rgba(45, 212, 191, 0.35);
+  background: rgba(45, 212, 191, 0.08);
+  color: #5eead4;
+  text-transform: none;
+  letter-spacing: 0;
 }
 
 .status {
@@ -1013,6 +1032,34 @@ ul, ol {
   border-color: rgba(251, 191, 36, 0.55);
   background: rgba(251, 191, 36, 0.15);
   color: #fde68a;
+}
+
+.footer-info,
+.footer-policies {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 10px;
+  align-items: center;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.footer-info a,
+.footer-policies a {
+  color: var(--muted);
+  transition: color 0.2s ease;
+}
+
+.footer-info a:hover,
+.footer-policies a:hover {
+  color: var(--cyan);
+}
+
+.footer-policies > span {
+  font-weight: 600;
+  color: var(--text-soft);
 }
 
 .footer-copy {
