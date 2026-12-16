@@ -70,7 +70,9 @@
       "contact.title": "파트너십과 문의",
       "contact.body":
         "파트너십, 애드센스, 제휴 심사, 사용자 문의 등 모든 연락은 아래 공식 이메일로 받고 있습니다. 편하게 보내주세요.",
-      "contact.note": "애드센스·제휴 심사 관련 안내도 동일한 이메일로 회신드립니다."
+      "contact.note": "애드센스·제휴 심사 관련 안내도 동일한 이메일로 회신드립니다.",
+      "footer.coffee": "☕ 커피 한 잔 후원하기",
+      "footer.coffeeAria": "Buy Me a Coffee에서 커피 한 잔으로 후원하기 (새 창)"
     },
     en: {
       documentTitle: "KeepTrackStudio — Making everyday life smoother, one practical tool at a time",
@@ -138,7 +140,9 @@
       "contact.title": "Partnerships and inquiries",
       "contact.body":
         "For partnerships, AdSense, affiliate reviews, or user questions, write to our official email below. We read every message.",
-      "contact.note": "AdSense and affiliate review inquiries are answered at the same address."
+      "contact.note": "AdSense and affiliate review inquiries are answered at the same address.",
+      "footer.coffee": "☕ Buy Me a Coffee",
+      "footer.coffeeAria": "Support KeepTrackStudio on Buy Me a Coffee (opens in a new tab)"
     }
   };
 

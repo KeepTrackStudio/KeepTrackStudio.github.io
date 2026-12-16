@@ -994,6 +994,27 @@ ul, ol {
   color: var(--cyan);
 }
 
+.footer-nav a.footer-coffee {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 12px;
+  border: 1px solid rgba(251, 191, 36, 0.28);
+  border-radius: 999px;
+  background: rgba(251, 191, 36, 0.09);
+  color: #fcd34d;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.5;
+  transition: border-color 0.2s ease, background 0.2s ease, color 0.2s ease;
+}
+
+.footer-nav a.footer-coffee:hover {
+  border-color: rgba(251, 191, 36, 0.55);
+  background: rgba(251, 191, 36, 0.15);
+  color: #fde68a;
+}
+
 .footer-copy {
   grid-column: 1 / -1;
   padding-top: 18px;
